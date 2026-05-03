@@ -1,0 +1,122 @@
+{
+  "brand_name": "Peluquería local",
+  "layout_variant": "gallery_first",
+  "eyebrow": "Peluqueria local con precios claros y reserva simple por WhatsApp",
+  "hero_title": "Peluquería en Pocitos",
+  "hero_subtitle": "Mostra servicios reales, precios claros y coordina tu turno por WhatsApp de forma simple.",
+  "primary_cta": "Pedir turno",
+  "secondary_cta": "Ver galeria",
+  "peek_message": "Servicios reales, precios visibles y reserva simple desde el celular.",
+  "section_labels": {
+    "nav_primary": "Galeria",
+    "nav_secondary": "Reserva",
+    "gallery_kicker": "Galeria",
+    "gallery_heading": "Trabajos recientes",
+    "services_kicker": "Servicios",
+    "services_heading": "Servicios y precios",
+    "benefits_kicker": "Antes de reservar",
+    "benefits_heading": "Lo que conviene ver rapido para confiar",
+    "process_kicker": "Reserva",
+    "process_heading": "Como reservar tu turno",
+    "proof_kicker": "Confianza",
+    "proof_heading": "Senales que sostienen una experiencia prolija",
+    "faq_kicker": "FAQ",
+    "faq_heading": "Antes de escribirme",
+    "contact_kicker": "Agenda"
+  },
+  "gallery_items": [
+    {
+      "title": "Cortes con forma limpia",
+      "note": "Capas, puntas y terminacion prolija para todos los dias.",
+      "image_alt": "Corte de peluqueria con brushing prolijo",
+      "image_path": "assets/gallery-01.jpg"
+    },
+    {
+      "title": "Color y tintura",
+      "note": "Cambios de tono, mantenimiento y asesoramiento segun el look buscado.",
+      "image_alt": "Servicio de coloracion y tintura en peluqueria",
+      "image_path": "assets/gallery-02.jpg"
+    },
+    {
+      "title": "Brushing y peinado",
+      "note": "Terminacion lista para oficina, evento o salida sin sumar friccion al turno.",
+      "image_alt": "Brushing y peinado listo para reservar",
+      "image_path": "assets/gallery-03.jpg"
+    }
+  ],
+  "metrics": [
+    "Servicios reales",
+    "Reserva por WhatsApp",
+    "Precios visibles desde el inicio"
+  ],
+  "services": [
+    {
+      "title": "Cortes",
+      "body": "Precio de referencia: $500. Opciones para mantenimiento, cambio de look o terminacion prolija en un mismo turno."
+    },
+    {
+      "title": "tintura",
+      "body": "Precio de referencia: $1200. Coloracion, retoque y asesoramiento segun tono, largo y mantenimiento que necesites."
+    },
+    {
+      "title": "Consulta por estilo",
+      "body": "Podes contar el cambio que queres hacer y seguir por WhatsApp con precio y disponibilidad."
+    }
+  ],
+  "benefits": [
+    "Ves rapido que servicios se hacen y cuanto cuesta empezar",
+    "El siguiente paso para reservar queda claro desde el celular",
+    "La propuesta transmite prolijidad y foco en un turno real"
+  ],
+  "process": [
+    {
+      "title": "Mira servicios y precios",
+      "body": "Ubicas corte, color o brushing sin tener que adivinar que incluye cada opcion."
+    },
+    {
+      "title": "Escribi por WhatsApp",
+      "body": "Mandas tu consulta, horario ideal o referencia y seguimos directo por mensaje."
+    },
+    {
+      "title": "Coordina tu turno",
+      "body": "Cerramos disponibilidad, detalles y el siguiente paso sin formularios largos."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Oferta clara",
+      "role": "Antes del turno",
+      "quote": "Queda claro que servicios hay y como reservar sin perder tiempo."
+    },
+    {
+      "name": "Reserva simple",
+      "role": "WhatsApp",
+      "quote": "El contacto queda visible desde el primer bloque para pasar de mirar a escribir en un toque."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo consultar precio antes de reservar?",
+      "answer": "Si. La idea es que veas servicios reales y sigas por WhatsApp con cualquier detalle extra."
+    },
+    {
+      "question": "¿Se puede coordinar un horario puntual?",
+      "answer": "Si. Mandas el horario que te sirve y seguimos por mensaje con disponibilidad real."
+    },
+    {
+      "question": "¿Se pueden sumar fotos reales despues?",
+      "answer": "Si. El sitio ya queda listo para sumar trabajos reales en la siguiente iteracion."
+    },
+    {
+      "question": "¿Se puede destacar promo o servicio estrella?",
+      "answer": "Si. Se puede priorizar el servicio que mas convenga vender desde el primer pantallazo."
+    }
+  ],
+  "contact_heading": "Reserva tu turno",
+  "contact_intro": "Escribi por WhatsApp con el servicio que te interesa, el horario que te sirve y cualquier referencia util para coordinar sin vueltas.",
+  "hero_image_caption": "Servicios reales de peluqueria o barberia con enfoque local y reserva directa",
+  "project_type": "landing",
+  "market": "uruguay",
+  "idea": "Quiero landing para mi peluquería en Pocitos, Montevideo. Cortes $500, tintura $1200. WhatsApp 094111222",
+  "vertical_key": "belleza"
+}
